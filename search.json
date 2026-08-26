@@ -53,7 +53,7 @@
     "href": "index.html#building-the-site",
     "title": "alttip",
     "section": "Building the site",
-    "text": "Building the site\nsource(\"altdoc/build-site.R\")\nbuild_site()\nA preview can be viewed using altdoc::preview_docs()."
+    "text": "Building the site\nsource(\"altdoc/build-site.R\")\nbuild_site()\nA preview can then be viewed using altdoc::preview_docs()."
   },
   {
     "objectID": "vignettes/getting-started.html",
