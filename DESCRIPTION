@@ -1,6 +1,7 @@
 Package: alttip
 Title: Toy Package Showcasing 'altdown' and 'reftip' Together
 Version: 0.0.0.9000
+Date: 2026-08-27
 Authors@R:
     person(given = "Bjarke", family = "Hautop Kristensen", email = "bjarke.hautop@gmail.com", role = c("aut", "cre"))
 Description: A toy R package. It exists only
