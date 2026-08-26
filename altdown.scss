@@ -249,6 +249,7 @@ pre code {
 
 code {
   overflow-wrap: break-word;
+  background-color: mix($body-bg, $body-color, 92%);
 }
 
 /* reference tables (man pages) ============================================== */
