@@ -1,0 +1,163 @@
+[
+  {
+    "objectID": "CITATION.html",
+    "href": "CITATION.html",
+    "title": "Citation",
+    "section": "",
+    "text": "Citation\nTo cite package ‘alttip’ in publications use:\n\nHautop Kristensen B (????). alttip: Toy Package Showcasing ‘altdown’ and ‘reftip’ Together. R package version 0.0.0.9000, https://github.com/bjarkehautop/alttip."
+  },
+  {
+    "objectID": "man/Counter.html",
+    "href": "man/Counter.html",
+    "title": "alttip 0.0.0.9000",
+    "section": "",
+    "text": "An R6 class, kept deliberately small. Exists to show another case reftip can’t resolve: a call through $, like counter$increment(), since nothing in the source says which class’s methods to look up (see reftip’s known limitations).\n\n\n\n\n\n\nCounter$new()\n\n\nCounter$increment()\n\n\nCounter$value()\n\n\nCounter$clone()\n\n\n\n\n\nCreate a new counter.\n\n\nCounter\\$new(start = 0)\n\n\n\n\n\nstart\n\n\nNumeric. The starting value.\n\n\n\n\n\n\nIncrement the counter.\n\n\nCounter\\$increment(by = 1)\n\n\n\n\n\nby\n\n\nNumeric. The amount to increment by.\n\n\n\n\n\n\nRead the current value.\n\n\nCounter\\$value()\n\n\n\n\nThe objects of this class are cloneable with this method.\n\n\nCounter\\$clone(deep = FALSE)\n\n\n\n\n\ndeep\n\n\nWhether to make a deep clone.\n\n\n\n\n\n\n\nlibrary(\"alttip\")\n\ncounter &lt;- Counter$new()\ncounter$increment()\ncounter$increment(by = 2)\ncounter$value()\n\n[1] 3"
+  },
+  {
+    "objectID": "man/Counter.html#a-simple-counter",
+    "href": "man/Counter.html#a-simple-counter",
+    "title": "alttip 0.0.0.9000",
+    "section": "",
+    "text": "An R6 class, kept deliberately small. Exists to show another case reftip can’t resolve: a call through $, like counter$increment(), since nothing in the source says which class’s methods to look up (see reftip’s known limitations).\n\n\n\n\n\n\nCounter$new()\n\n\nCounter$increment()\n\n\nCounter$value()\n\n\nCounter$clone()\n\n\n\n\n\nCreate a new counter.\n\n\nCounter\\$new(start = 0)\n\n\n\n\n\nstart\n\n\nNumeric. The starting value.\n\n\n\n\n\n\nIncrement the counter.\n\n\nCounter\\$increment(by = 1)\n\n\n\n\n\nby\n\n\nNumeric. The amount to increment by.\n\n\n\n\n\n\nRead the current value.\n\n\nCounter\\$value()\n\n\n\n\nThe objects of this class are cloneable with this method.\n\n\nCounter\\$clone(deep = FALSE)\n\n\n\n\n\ndeep\n\n\nWhether to make a deep clone.\n\n\n\n\n\n\n\nlibrary(\"alttip\")\n\ncounter &lt;- Counter$new()\ncounter$increment()\ncounter$increment(by = 2)\ncounter$value()\n\n[1] 3"
+  },
+  {
+    "objectID": "man/speak.html",
+    "href": "man/speak.html",
+    "title": "alttip 0.0.0.9000",
+    "section": "",
+    "text": "A generic with a single animal method. Calling it by its full method name, speak.animal(), gets a narrowed tooltip; calling the generic, speak(), dispatches at runtime and can’t be resolved from man/*.Rd alone (see reftip’s known limitations).\n\n\n\nspeak(x, ...)\n\n## S3 method for class 'animal'\nspeak(x, ...)\n\n\n\n\n\n\n\nx\n\n\nAn object to make speak.\n\n\n\n\n…\n\n\nPassed to methods.\n\n\n\n\n\n\nInvisibly, x."
+  },
+  {
+    "objectID": "man/speak.html#make-something-speak",
+    "href": "man/speak.html#make-something-speak",
+    "title": "alttip 0.0.0.9000",
+    "section": "",
+    "text": "A generic with a single animal method. Calling it by its full method name, speak.animal(), gets a narrowed tooltip; calling the generic, speak(), dispatches at runtime and can’t be resolved from man/*.Rd alone (see reftip’s known limitations).\n\n\n\nspeak(x, ...)\n\n## S3 method for class 'animal'\nspeak(x, ...)\n\n\n\n\n\n\n\nx\n\n\nAn object to make speak.\n\n\n\n\n…\n\n\nPassed to methods.\n\n\n\n\n\n\nInvisibly, x."
+  },
+  {
+    "objectID": "LICENSE.html",
+    "href": "LICENSE.html",
+    "title": "MIT License",
+    "section": "",
+    "text": "MIT License\nCopyright (c) 2026 alttip authors\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the “Software”), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\nTHE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "alttip",
+    "section": "",
+    "text": "Browse source code\nReport a bug\n\n\n\nFull license\nMIT + file LICENSE\n\n\n\nCiting alttip\n\n\n\nBjarke Hautop Kristensen\nAuthor, maintainer"
+  },
+  {
+    "objectID": "index.html#building-the-site",
+    "href": "index.html#building-the-site",
+    "title": "alttip",
+    "section": "Building the site",
+    "text": "Building the site\nsource(\"altdoc/build-site.R\")\nbuild_site()\nA preview can be viewed using altdoc::preview_docs()."
+  },
+  {
+    "objectID": "vignettes/getting-started.html",
+    "href": "vignettes/getting-started.html",
+    "title": "Getting started with alttip",
+    "section": "",
+    "text": "This vignette showcases altdoc styled with altdown’s pkgdown theme, with function hover previews and links from reftip.\nlibrary(alttip)"
+  },
+  {
+    "objectID": "vignettes/getting-started.html#a-plain-call",
+    "href": "vignettes/getting-started.html#a-plain-call",
+    "title": "Getting started with alttip",
+    "section": "A plain call",
+    "text": "A plain call\n\n\n\n\n\n\nNote\n\n\n\ngreet() and add() are ordinary functions. Hover either one, in a code block or in prose, and you get a tooltip.\n\n\n\ngreet(\"alttip\")\n\n[1] \"Hello, alttip!\"\n\nadd(2, 40)\n\n[1] 42"
+  },
+  {
+    "objectID": "vignettes/getting-started.html#an-s3-method-called-by-name",
+    "href": "vignettes/getting-started.html#an-s3-method-called-by-name",
+    "title": "Getting started with alttip",
+    "section": "An S3 method, called by name",
+    "text": "An S3 method, called by name\nanimal() and speak.animal() share one Rd page and one \\usage{} block. Calling the method by its full dotted name is something downlit alone won’t resolve for an unpublished package; reftip fixes that and narrows the tooltip to just this method, not the whole block.\n\nrex &lt;- animal(\"Rex\", \"woof\")\nspeak.animal(rex)\n\nRex says woof!\n\n\n\n\n\n\n\n\nTipTip\n\n\n\nprint.animal() works the same way; try hovering it.\n\n\n\nprint(rex)\n\n&lt;animal: Rex&gt;"
+  },
+  {
+    "objectID": "vignettes/getting-started.html#known-limitations",
+    "href": "vignettes/getting-started.html#known-limitations",
+    "title": "Getting started with alttip",
+    "section": "Known limitations",
+    "text": "Known limitations\n\n\n\n\n\n\nWarningGeneric dispatch\n\n\n\nspeak() is a generic; which method runs depends on rex’s class at runtime. reftip only reads man/*.Rd and never evaluates code, so a plain call to the generic stays untouched.\n\n\n\nspeak(rex)\n\nRex says woof!\n\n\n\n\n\n\n\n\nWarningR6 methods\n\n\n\nSame story for $: nothing in counter$increment() says which class’s methods to look up, so it stays untouched too.\n\n\n\ncounter &lt;- Counter$new()\ncounter$increment()\ncounter$increment(by = 2)\ncounter$value()\n\n[1] 3\n\n\n\n\n\n\n\n\nImportant\n\n\n\nThis package is a toy, built only to demonstrate altdown and reftip together. Don’t expect real functionality here."
+  },
+  {
+    "objectID": "NEWS.html",
+    "href": "NEWS.html",
+    "title": "alttip 0.0.0.9000",
+    "section": "",
+    "text": "alttip 0.0.0.9000\n\nInitial toy release, showcasing altdown + reftip together."
+  },
+  {
+    "objectID": "reference.html",
+    "href": "reference.html",
+    "title": "Function reference",
+    "section": "",
+    "text": "greet()\n\n\nGreet someone\n\n\nadd()\n\n\nAdd two numbers"
+  },
+  {
+    "objectID": "reference.html#plain-functions",
+    "href": "reference.html#plain-functions",
+    "title": "Function reference",
+    "section": "",
+    "text": "greet()\n\n\nGreet someone\n\n\nadd()\n\n\nAdd two numbers"
+  },
+  {
+    "objectID": "reference.html#s3-class",
+    "href": "reference.html#s3-class",
+    "title": "Function reference",
+    "section": "S3 class",
+    "text": "S3 class\n\n\nanimal()\n\n\nAn animal\n\n\nprint.animal()\n\n\nAn animal\n\n\nspeak()\n\n\nMake something speak\n\n\nspeak.animal()\n\n\nMake something speak"
+  },
+  {
+    "objectID": "reference.html#r6-class",
+    "href": "reference.html#r6-class",
+    "title": "Function reference",
+    "section": "R6 class",
+    "text": "R6 class\n\n\nCounter()\n\n\nA simple counter"
+  },
+  {
+    "objectID": "man/add.html",
+    "href": "man/add.html",
+    "title": "alttip 0.0.0.9000",
+    "section": "",
+    "text": "Add two numbers\n\n\n\nadd(x, y)\n\n\n\n\n\n\n\nx\n\n\nA numeric value.\n\n\n\n\ny\n\n\nA numeric value.\n\n\n\n\n\n\nThe sum of x and y.\n\n\n\n\nlibrary(\"alttip\")\n\nadd(1, 2)\n\n[1] 3"
+  },
+  {
+    "objectID": "man/add.html#add-two-numbers",
+    "href": "man/add.html#add-two-numbers",
+    "title": "alttip 0.0.0.9000",
+    "section": "",
+    "text": "Add two numbers\n\n\n\nadd(x, y)\n\n\n\n\n\n\n\nx\n\n\nA numeric value.\n\n\n\n\ny\n\n\nA numeric value.\n\n\n\n\n\n\nThe sum of x and y.\n\n\n\n\nlibrary(\"alttip\")\n\nadd(1, 2)\n\n[1] 3"
+  },
+  {
+    "objectID": "man/animal.html",
+    "href": "man/animal.html",
+    "title": "alttip 0.0.0.9000",
+    "section": "",
+    "text": "A minimal S3 class, kept deliberately small so its whole  block fits in one tooltip. Exists to show the case downlit can’t resolve on its own: a call written out by an S3 method’s full dotted name.\n\n\n\nanimal(name, sound)\n\n## S3 method for class 'animal'\nprint(x, ...)\n\n\n\n\n\n\n\nname\n\n\nCharacter. The animal’s name.\n\n\n\n\nsound\n\n\nCharacter. The sound it makes.\n\n\n\n\nx\n\n\nAn animal object.\n\n\n\n\n…\n\n\nUnused.\n\n\n\n\n\n\nAn object of class animal.\n\n\n\n\nlibrary(\"alttip\")\n\nrex &lt;- animal(\"Rex\", \"woof\")\nspeak(rex)\n\nRex says woof!"
+  },
+  {
+    "objectID": "man/animal.html#an-animal",
+    "href": "man/animal.html#an-animal",
+    "title": "alttip 0.0.0.9000",
+    "section": "",
+    "text": "A minimal S3 class, kept deliberately small so its whole  block fits in one tooltip. Exists to show the case downlit can’t resolve on its own: a call written out by an S3 method’s full dotted name.\n\n\n\nanimal(name, sound)\n\n## S3 method for class 'animal'\nprint(x, ...)\n\n\n\n\n\n\n\nname\n\n\nCharacter. The animal’s name.\n\n\n\n\nsound\n\n\nCharacter. The sound it makes.\n\n\n\n\nx\n\n\nAn animal object.\n\n\n\n\n…\n\n\nUnused.\n\n\n\n\n\n\nAn object of class animal.\n\n\n\n\nlibrary(\"alttip\")\n\nrex &lt;- animal(\"Rex\", \"woof\")\nspeak(rex)\n\nRex says woof!"
+  },
+  {
+    "objectID": "man/greet.html",
+    "href": "man/greet.html",
+    "title": "alttip 0.0.0.9000",
+    "section": "",
+    "text": "A toy function that returns a greeting message. Used only to give this package something plain to document and link to.\n\n\n\ngreet(name = \"world\", loud = FALSE)\n\n\n\n\n\n\n\nname\n\n\nA character string with the name to greet.\n\n\n\n\nloud\n\n\nLogical. If TRUE, the greeting is shouted (all caps).\n\n\n\n\n\n\nA character string with the greeting.\n\n\n\n\nlibrary(\"alttip\")\n\ngreet(\"world\")\n\n[1] \"Hello, world!\"\n\ngreet(\"world\", loud = TRUE)\n\n[1] \"HELLO, WORLD!\""
+  },
+  {
+    "objectID": "man/greet.html#greet-someone",
+    "href": "man/greet.html#greet-someone",
+    "title": "alttip 0.0.0.9000",
+    "section": "",
+    "text": "A toy function that returns a greeting message. Used only to give this package something plain to document and link to.\n\n\n\ngreet(name = \"world\", loud = FALSE)\n\n\n\n\n\n\n\nname\n\n\nA character string with the name to greet.\n\n\n\n\nloud\n\n\nLogical. If TRUE, the greeting is shouted (all caps).\n\n\n\n\n\n\nA character string with the greeting.\n\n\n\n\nlibrary(\"alttip\")\n\ngreet(\"world\")\n\n[1] \"Hello, world!\"\n\ngreet(\"world\", loud = TRUE)\n\n[1] \"HELLO, WORLD!\""
+  }
+]
