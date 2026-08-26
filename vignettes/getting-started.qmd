@@ -1,0 +1,80 @@
+---
+title: "Getting started with alttip"
+vignette: >
+  %\VignetteIndexEntry{Getting started with alttip}
+  %\VignetteEngine{quarto::html}
+  %\VignetteEncoding{UTF-8}
+---
+
+This vignette showcases [altdoc](https://altdoc.etiennebacher.com/#/) styled with
+[altdown](https://github.com/bjarkehautop/altdown)'s pkgdown theme, with
+function hover previews and links from
+[reftip](https://github.com/bjarkehautop/reftip).
+
+```{r setup}
+library(alttip)
+```
+
+## A plain call
+
+::: {.callout-note}
+`greet()` and `add()` are ordinary functions. Hover either one, in a code
+block or in prose, and you get a tooltip.
+:::
+
+```{r}
+greet("alttip")
+add(2, 40)
+```
+
+## An S3 method, called by name
+
+`animal()` and `speak.animal()` share one Rd page and one `\usage{}` block.
+Calling the method by its full dotted name is something downlit alone won't
+resolve for an unpublished package; reftip fixes that and narrows the
+tooltip to just this method, not the whole block.
+
+```{r}
+rex <- animal("Rex", "woof")
+speak.animal(rex)
+```
+
+::: {.callout-tip}
+## Tip
+`print.animal()` works the same way; try hovering it.
+:::
+
+```{r}
+print(rex)
+```
+
+## Known limitations
+
+::: {.callout-warning}
+## Generic dispatch
+`speak()` is a generic; which method runs depends on `rex`'s class at
+runtime. reftip only reads `man/*.Rd` and never evaluates code, so a plain
+call to the generic stays untouched.
+:::
+
+```{r}
+speak(rex)
+```
+
+::: {.callout-warning}
+## R6 methods
+Same story for `$`: nothing in `counter$increment()` says which class's
+methods to look up, so it stays untouched too.
+:::
+
+```{r}
+counter <- Counter$new()
+counter$increment()
+counter$increment(by = 2)
+counter$value()
+```
+
+::: {.callout-important}
+This package is a toy, built only to demonstrate `altdown` and `reftip`
+together. Don't expect real functionality here.
+:::

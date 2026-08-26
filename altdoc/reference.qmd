@@ -1,0 +1,36 @@
+---
+title: "Function reference"
+---
+
+## Plain functions
+
+<dl class="ref-index">
+<dt><code><a href="man/greet.qmd">greet()</a></code></dt>
+<dd>Greet someone</dd>
+
+<dt><code><a href="man/add.qmd">add()</a></code></dt>
+<dd>Add two numbers</dd>
+</dl>
+
+## S3 class
+
+<dl class="ref-index">
+<dt><code><a href="man/animal.qmd">animal()</a></code></dt>
+<dd>An animal</dd>
+
+<dt><code><a href="man/animal.qmd">print.animal()</a></code></dt>
+<dd>An animal</dd>
+
+<dt><code><a href="man/speak.qmd">speak()</a></code></dt>
+<dd>Make something speak</dd>
+
+<dt><code><a href="man/speak.qmd">speak.animal()</a></code></dt>
+<dd>Make something speak</dd>
+</dl>
+
+## R6 class
+
+<dl class="ref-index">
+<dt><code><a href="man/Counter.qmd">Counter()</a></code></dt>
+<dd>A simple counter</dd>
+</dl>

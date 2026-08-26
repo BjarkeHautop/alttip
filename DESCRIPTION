@@ -1,0 +1,30 @@
+Package: alttip
+Title: Toy Package Showcasing 'altdown' and 'reftip' Together
+Version: 0.0.0.9000
+Authors@R:
+    person(given = "Bjarke", family = "Hautop Kristensen", email = "bjarke.hautop@gmail.com", role = c("aut", "cre"))
+Description: A toy R package. It exists only
+    to show what a real package's site looks like once it adopts both
+    'altdown' (a pkgdown-styled 'altdoc' theme) and 'reftip' (hover
+    tooltips for its reference links).
+License: MIT + file LICENSE
+URL: https://github.com/bjarkehautop/alttip
+BugReports: https://github.com/bjarkehautop/alttip/issues
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+Imports:
+    R6
+Suggests:
+    altdoc,
+    cli,
+    desc,
+    fs,
+    quarto,
+    reftip,
+    testthat (>= 3.0.0),
+    yaml
+VignetteBuilder: quarto
+Remotes:
+    bjarkehautop/reftip
+Config/testthat/edition: 3
+Config/roxygen2/version: 8.1.0
