@@ -20,6 +20,6 @@ Invisibly, \code{x}.
 \description{
 A generic with a single \code{animal} method. Calling it by its full method
 name, \code{speak.animal()}, gets a narrowed tooltip; calling the generic,
-\code{speak()}, dispatches at runtime and can't be resolved from \verb{man/*.Rd}
-alone (see reftip's known limitations).
+\code{speak()}, also resolves (it's aliased and exported here), just to this
+page's whole \verb{\\usage\{\}} block rather than the narrowed method signature.
 }

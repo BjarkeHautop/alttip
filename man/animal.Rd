@@ -28,5 +28,5 @@ own: a call written out by an S3 method's full dotted name.
 }
 \examples{
 rex <- animal("Rex", "woof")
-speak(rex)
+speak.animal(rex)
 }

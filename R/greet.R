@@ -1,7 +1,7 @@
 #' Greet someone
 #'
-#' A toy function that returns a greeting message. Used only to give this
-#' package something plain to document and link to.
+#' A toy function that returns a greeting message.
+#' Only first sentence shown on preview.
 #'
 #' @param name A character string with the name to greet.
 #' @param loud Logical. If `TRUE`, the greeting is shouted (all caps).

@@ -1,8 +1,6 @@
 #' An animal
 #'
-#' A minimal S3 class, kept deliberately small so its whole `\usage{}` block
-#' fits in one tooltip. Exists to show the case downlit can't resolve on its
-#' own: a call written out by an S3 method's full dotted name.
+#' A minimal S3 class for showvcase. Only first sentence shown on preview.
 #'
 #' @param name Character. The animal's name.
 #' @param sound Character. The sound it makes.
@@ -12,7 +10,7 @@
 #'
 #' @examples
 #' rex <- animal("Rex", "woof")
-#' speak(rex)
+#' speak.animal(rex)
 animal <- function(name, sound) {
   structure(list(name = name, sound = sound), class = "animal")
 }
@@ -29,10 +27,7 @@ print.animal <- function(x, ...) {
 
 #' Make something speak
 #'
-#' A generic with a single `animal` method. Calling it by its full method
-#' name, `speak.animal()`, gets a narrowed tooltip; calling the generic,
-#' `speak()`, dispatches at runtime and can't be resolved from `man/*.Rd`
-#' alone (see reftip's known limitations).
+#' A generic with a single `animal` method. Only first sentence shown on preview.
 #'
 #' @param x An object to make speak.
 #' @param ... Passed to methods.

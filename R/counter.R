@@ -1,9 +1,7 @@
 #' A simple counter
 #'
-#' An `R6` class, kept deliberately small. Exists to show another case
-#' reftip can't resolve: a call through `$`, like `counter$increment()`,
-#' since nothing in the source says which class's methods to look up (see
-#' reftip's known limitations).
+#' An `R6` class, kept deliberately small.
+#' Only first sentence shown on preview.
 #'
 #' @export
 #'
@@ -14,7 +12,7 @@
 #' counter$increment()
 #' counter$increment(by = 2)
 #' counter$value()
-Counter <- R6::R6Class( # nolint: object_name_linter.
+Counter <- R6::R6Class(
   "Counter",
   public = list(
     #' @description Create a new counter.

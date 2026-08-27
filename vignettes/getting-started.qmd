@@ -29,10 +29,7 @@ add(2, 40)
 
 ## An S3 method, called by name
 
-`animal()` and `speak.animal()` share one Rd page and one `\usage{}` block.
-Calling the method by its full dotted name is something downlit alone won't
-resolve for an unpublished package; reftip fixes that and narrows the
-tooltip to just this method, not the whole block.
+`animal()` and `speak.animal()` share one Rd page and one `\usage{}` block. reftip narrows the tooltip to just this method, not the whole block.
 
 ```{r}
 rex <- animal("Rex", "woof")
@@ -45,20 +42,19 @@ speak.animal(rex)
 :::
 
 ```{r}
-print(rex)
+print.animal(rex)
 ```
 
 ## Known limitations
 
 ::: {.callout-warning}
 ## Generic dispatch
-`speak()` is a generic; which method runs depends on `rex`'s class at
-runtime. reftip only reads `man/*.Rd` and never evaluates code, so a plain
-call to the generic stays untouched.
+`print()` is a generic; which method runs depends on `rex`'s class at
+runtime. reftip doesn't run code, so it doesn't know which method it belongs to. Hence no preview is given.
 :::
 
 ```{r}
-speak(rex)
+print(rex)
 ```
 
 ::: {.callout-warning}
