@@ -66,6 +66,25 @@ sidebar_section <- function(heading, bullets) {
   )
 }
 
+cran_url_if_available <- function(pkg_name) {
+  if (is.na(pkg_name) || !requireNamespace("httr2", quietly = TRUE)) {
+    return(NA_character_)
+  }
+  cran_url <- paste0("https://cloud.r-project.org/package=", pkg_name)
+  resp <- tryCatch(
+    httr2::req_perform(httr2::req_error(
+      httr2::request(cran_url),
+      function(resp) FALSE
+    )),
+    error = function(e) NULL
+  )
+  if (!is.null(resp) && !httr2::resp_is_error(resp)) {
+    cran_url
+  } else {
+    NA_character_
+  }
+}
+
 data_sidebar_links <- function(path = pkg_path) {
   gh_url <- tryCatch(
     Filter(function(u) grepl("github\\.com", u), desc::desc_get_urls(path)),
@@ -75,8 +94,16 @@ data_sidebar_links <- function(path = pkg_path) {
     desc::desc_get_field("BugReports", default = NA, file = path),
     error = function(e) NA
   )
+  pkg_name <- tryCatch(
+    desc::desc_get_field("Package", default = NA, file = path),
+    error = function(e) NA
+  )
 
   links <- character()
+  cran_url <- cran_url_if_available(pkg_name)
+  if (!is.na(cran_url)) {
+    links <- c(links, sprintf("[View on CRAN](%s)", cran_url))
+  }
   if (length(gh_url) > 0) {
     links <- c(links, sprintf("[Browse source code](%s)", gh_url[[1]]))
   }

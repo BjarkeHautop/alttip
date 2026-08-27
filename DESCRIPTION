@@ -20,6 +20,7 @@ Suggests:
     cli,
     desc,
     fs,
+    httr2,
     quarto,
     reftip,
     testthat (>= 3.0.0),
