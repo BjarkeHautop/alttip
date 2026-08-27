@@ -413,7 +413,7 @@ Note
 </section>
 <section id="an-s3-method-called-by-name" class="level2">
 <h2 class="anchored" data-anchor-id="an-s3-method-called-by-name">An S3 method, called by name</h2>
-<p><code><a class="reftip-ref" data-reftip="t3" href="../man/animal.html">animal()</a></code> and <code><a class="reftip-ref" data-reftip="t4" href="../man/speak.html">speak.animal()</a></code> share one Rd page and one <code>\usage{}</code> block. Calling the method by its full dotted name is something downlit alone won’t resolve for an unpublished package; reftip fixes that and narrows the tooltip to just this method, not the whole block.</p>
+<p><code><a class="reftip-ref" data-reftip="t3" href="../man/animal.html">animal()</a></code> and <code><a class="reftip-ref" data-reftip="t4" href="../man/speak.html">speak.animal()</a></code> share one Rd page and one <code>\usage{}</code> block. reftip narrows the tooltip to just this method, not the whole block.</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb6"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a>rex <span class="ot">&lt;-</span> <span class="fu"><a class="reftip-ref" data-reftip="t3" href="../man/animal.html">animal</a></span>(<span class="st">"Rex"</span>, <span class="st">"woof"</span>)</span>
 <span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a><span class="fu"><a class="reftip-ref" data-reftip="t4" href="../man/speak.html">speak.animal</a></span>(rex)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
@@ -435,7 +435,7 @@ Note
 </div>
 </div>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb8"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="fu">print</span>(rex)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb8"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="fu"><a class="reftip-ref" data-reftip="t5" href="../man/animal.html">print.animal</a></span>(rex)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>&lt;animal: Rex&gt;</code></pre>
 </div>
@@ -453,13 +453,13 @@ Note
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p><code><a class="reftip-ref" data-reftip="t6" href="../man/speak.html">speak()</a></code> is a generic; which method runs depends on <code>rex</code>’s class at runtime. reftip only reads <code>man/*.Rd</code> and never evaluates code, so a plain call to the generic stays untouched.</p>
+<p><code>print()</code> is a generic; which method runs depends on <code>rex</code>’s class at runtime. reftip doesn’t run code, so it doesn’t know which method it belongs to. Hence no preview is given.</p>
 </div>
 </div>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb10"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a><span class="fu"><a class="reftip-ref" data-reftip="t6" href="../man/speak.html">speak</a></span>(rex)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb10"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a><span class="fu">print</span>(rex)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
-<pre><code>Rex says woof!</code></pre>
+<pre><code>&lt;animal: Rex&gt;</code></pre>
 </div>
 </div>
 <div class="callout callout-style-default callout-warning callout-titled">
@@ -990,7 +990,7 @@ Important
 
 
 
-<div class="reftip-payload" hidden><div class="reftip-tip" data-for="t1"><code class="reftip-sig">greet(name = &quot;world&quot;, loud = FALSE)</code><span class="reftip-brief">A toy function that returns a greeting message.</span></div><div class="reftip-tip" data-for="t2"><code class="reftip-sig">add(x, y)</code><span class="reftip-brief">Add two numbers</span></div><div class="reftip-tip" data-for="t3"><code class="reftip-sig">animal(name, sound)</code><span class="reftip-brief">A minimal S3 class, kept deliberately small so its whole usage{} block fits in one tooltip.</span></div><div class="reftip-tip" data-for="t4"><code class="reftip-sig">speak.animal(x, ...)</code><span class="reftip-brief">A generic with a single animal method.</span></div><div class="reftip-tip" data-for="t5"><code class="reftip-sig">print.animal(x, ...)</code><span class="reftip-brief">A minimal S3 class, kept deliberately small so its whole usage{} block fits in one tooltip.</span></div><div class="reftip-tip" data-for="t6"><code class="reftip-sig">speak(x, ...)</code><span class="reftip-brief">A generic with a single animal method.</span></div></div>
+<div class="reftip-payload" hidden><div class="reftip-tip" data-for="t1"><code class="reftip-sig">greet(name = &quot;world&quot;, loud = FALSE)</code><span class="reftip-brief">A toy function that returns a greeting message.</span></div><div class="reftip-tip" data-for="t2"><code class="reftip-sig">add(x, y)</code><span class="reftip-brief">Add two numbers</span></div><div class="reftip-tip" data-for="t3"><code class="reftip-sig">animal(name, sound)</code><span class="reftip-brief">A minimal S3 class, kept deliberately small so its whole usage{} block fits in one tooltip.</span></div><div class="reftip-tip" data-for="t4"><code class="reftip-sig">speak.animal(x, ...)</code><span class="reftip-brief">A generic with a single animal method.</span></div><div class="reftip-tip" data-for="t5"><code class="reftip-sig">print.animal(x, ...)</code><span class="reftip-brief">A minimal S3 class, kept deliberately small so its whole usage{} block fits in one tooltip.</span></div></div>
 <script>
 (function(){
   var payload = document.currentScript.previousElementSibling;

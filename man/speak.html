@@ -338,7 +338,7 @@ a.reftip-ref{cursor:help;}
 <h2 class="unnumbered anchored" data-anchor-id="make-something-speak">Make something speak</h2>
 <section id="description" class="level3">
 <h3 class="anchored" data-anchor-id="description">Description</h3>
-<p>A generic with a single <code><a class="reftip-ref" data-reftip="t1" href="./animal.html">animal</a></code> method. Calling it by its full method name, <code><a class="reftip-ref" data-reftip="t2" href="./speak.html">speak.animal()</a></code>, gets a narrowed tooltip; calling the generic, <code><a class="reftip-ref" data-reftip="t3" href="./speak.html">speak()</a></code>, dispatches at runtime and can’t be resolved from <code style="white-space: pre;">man/*.Rd</code> alone (see reftip’s known limitations).</p>
+<p>A generic with a single <code><a class="reftip-ref" data-reftip="t1" href="./animal.html">animal</a></code> method. Calling it by its full method name, <code><a class="reftip-ref" data-reftip="t2" href="./speak.html">speak.animal()</a></code>, gets a narrowed tooltip; calling the generic, <code><a class="reftip-ref" data-reftip="t3" href="./speak.html">speak()</a></code>, also resolves (it’s aliased and exported here), just to this page’s whole <code style="white-space: pre;"></code> block rather than the narrowed method signature.</p>
 </section>
 <section id="usage" class="level3">
 <h3 class="anchored" data-anchor-id="usage">Usage</h3>
